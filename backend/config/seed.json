@@ -1,0 +1,485 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Conference Booking Customers",
+    "Conference Booking Slots",
+    "Conference Bookings",
+    "Conference Booking Payments",
+    "Conference Booking Cancellations"
+  ],
+  "departments": [
+    "Booking Admin",
+    "Front Desk",
+    "Customer Support",
+    "Manager"
+  ],
+  "records": [
+    {
+      "title": "Conference Booking Event Ticket Request",
+      "description": "Customer Code: CBC-2026-0001 | Name: Aarav Sharma | Category: Conference Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Conference Booking Cab Reservation",
+      "description": "Customer Code: CBC-2026-0002 | Name: Diya Patel | Category: Conference Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Conference Booking Equipment Booking",
+      "description": "Customer Code: CBC-2026-0003 | Name: Rohan Mehta | Category: Conference Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Conference Booking Room Booking Slot",
+      "description": "Customer Code: CBC-2026-0004 | Name: Ananya Rao | Category: Conference Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Conference Booking Event Ticket Request",
+      "description": "Customer Code: CBC-2026-0005 | Name: Kabir Singh | Category: Conference Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Conference Booking Cab Reservation",
+      "description": "Customer Code: CBC-2026-0006 | Name: Isha Nair | Category: Conference Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Conference Booking Equipment Booking",
+      "description": "Customer Code: CBC-2026-0007 | Name: Arjun Verma | Category: Conference Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Conference Booking Room Booking Slot",
+      "description": "Customer Code: CBC-2026-0008 | Name: Meera Iyer | Category: Conference Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Conference Booking Event Ticket Request",
+      "description": "Customer Code: CBC-2026-0009 | Name: Vivaan Joshi | Category: Conference Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Conference Booking Cab Reservation",
+      "description": "Customer Code: CBC-2026-0010 | Name: Sara Khan | Category: Conference Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Create Booking",
+      "amount": 100,
+      "note": "Create Booking for conference booking with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Reschedule Booking",
+      "amount": 200,
+      "note": "Reschedule Booking for conference booking with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Process Cancellation",
+      "amount": 300,
+      "note": "Process Cancellation for conference booking with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "ConferenceBookingCustomer",
+      "plural": "Conference Booking Customers",
+      "route": "/conference-booking-customers",
+      "seed": [
+        {
+          "customerCode": "CBC-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Conference Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "phone": "+91 9800000000",
+          "email": "aarav.sharma@example.edu",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "customerCode": "CBC-2026-0002",
+          "name": "Diya Patel",
+          "category": "Conference Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "phone": "+91 9800013791",
+          "email": "diya.patel@example.edu",
+          "title": "Conference Booking Cab Reservation"
+        },
+        {
+          "customerCode": "CBC-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Conference Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "phone": "+91 9800027582",
+          "email": "rohan.mehta@example.edu",
+          "title": "Conference Booking Equipment Booking"
+        },
+        {
+          "customerCode": "CBC-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Conference Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "phone": "+91 9800041373",
+          "email": "ananya.rao@example.edu",
+          "title": "Conference Booking Room Booking Slot"
+        },
+        {
+          "customerCode": "CBC-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Conference Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "phone": "+91 9800055164",
+          "email": "kabir.singh@example.edu",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "customerCode": "CBC-2026-0006",
+          "name": "Isha Nair",
+          "category": "Conference Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "phone": "+91 9800068955",
+          "email": "isha.nair@example.edu",
+          "title": "Conference Booking Cab Reservation"
+        },
+        {
+          "customerCode": "CBC-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Conference Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "phone": "+91 9800082746",
+          "email": "arjun.verma@example.edu",
+          "title": "Conference Booking Equipment Booking"
+        },
+        {
+          "customerCode": "CBC-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Conference Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "phone": "+91 9800096537",
+          "email": "meera.iyer@example.edu",
+          "title": "Conference Booking Room Booking Slot"
+        },
+        {
+          "customerCode": "CBC-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Conference Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "phone": "+91 9800110328",
+          "email": "vivaan.joshi@example.edu",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "customerCode": "CBC-2026-0010",
+          "name": "Sara Khan",
+          "category": "Conference Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "phone": "+91 9800124119",
+          "email": "sara.khan@example.edu",
+          "title": "Conference Booking Cab Reservation"
+        }
+      ]
+    },
+    {
+      "name": "ConferenceBookingSlot",
+      "plural": "Conference Booking Slots",
+      "route": "/conference-booking-slots",
+      "seed": [
+        {
+          "slotCode": "CBS-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Conference Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "slotDate": "2026-05-01",
+          "capacity": "Pune",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "slotCode": "CBS-2026-0002",
+          "name": "Diya Patel",
+          "category": "Conference Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "slotDate": "2026-05-02",
+          "capacity": "Mumbai",
+          "title": "Conference Booking Cab Reservation"
+        },
+        {
+          "slotCode": "CBS-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Conference Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "slotDate": "2026-05-03",
+          "capacity": "Bengaluru",
+          "title": "Conference Booking Equipment Booking"
+        },
+        {
+          "slotCode": "CBS-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Conference Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "slotDate": "2026-05-04",
+          "capacity": "Hyderabad",
+          "title": "Conference Booking Room Booking Slot"
+        },
+        {
+          "slotCode": "CBS-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Conference Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "slotDate": "2026-05-05",
+          "capacity": "Ahmedabad",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "slotCode": "CBS-2026-0006",
+          "name": "Isha Nair",
+          "category": "Conference Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "slotDate": "2026-05-06",
+          "capacity": "Jaipur",
+          "title": "Conference Booking Cab Reservation"
+        }
+      ]
+    },
+    {
+      "name": "ConferenceBookingBooking",
+      "plural": "Conference Bookings",
+      "route": "/conference-booking-bookings",
+      "seed": [
+        {
+          "bookingCode": "CB-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Conference Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "bookingNo": "CB-2026-0001",
+          "bookingDate": "2026-05-01",
+          "bookingStatus": "Active",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "bookingCode": "CB-2026-0002",
+          "name": "Diya Patel",
+          "category": "Conference Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "bookingNo": "CB-2026-0002",
+          "bookingDate": "2026-05-02",
+          "bookingStatus": "Pending Review",
+          "title": "Conference Booking Cab Reservation"
+        },
+        {
+          "bookingCode": "CB-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Conference Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "bookingNo": "CB-2026-0003",
+          "bookingDate": "2026-05-03",
+          "bookingStatus": "Approved",
+          "title": "Conference Booking Equipment Booking"
+        },
+        {
+          "bookingCode": "CB-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Conference Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "bookingNo": "CB-2026-0004",
+          "bookingDate": "2026-05-04",
+          "bookingStatus": "In Progress",
+          "title": "Conference Booking Room Booking Slot"
+        },
+        {
+          "bookingCode": "CB-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Conference Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "bookingNo": "CB-2026-0005",
+          "bookingDate": "2026-05-05",
+          "bookingStatus": "Closed",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "bookingCode": "CB-2026-0006",
+          "name": "Isha Nair",
+          "category": "Conference Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "bookingNo": "CB-2026-0006",
+          "bookingDate": "2026-05-06",
+          "bookingStatus": "Escalated",
+          "title": "Conference Booking Cab Reservation"
+        }
+      ]
+    },
+    {
+      "name": "ConferenceBookingPayment",
+      "plural": "Conference Booking Payments",
+      "route": "/conference-booking-payments",
+      "seed": [
+        {
+          "paymentCode": "CBP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Conference Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "paymentNo": "CBP-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "paymentCode": "CBP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Conference Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "paymentNo": "CBP-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Conference Booking Cab Reservation"
+        },
+        {
+          "paymentCode": "CBP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Conference Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "paymentNo": "CBP-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Conference Booking Equipment Booking"
+        },
+        {
+          "paymentCode": "CBP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Conference Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "paymentNo": "CBP-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Conference Booking Room Booking Slot"
+        },
+        {
+          "paymentCode": "CBP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Conference Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "paymentNo": "CBP-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "paymentCode": "CBP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Conference Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "paymentNo": "CBP-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Conference Booking Cab Reservation"
+        }
+      ]
+    },
+    {
+      "name": "ConferenceBookingCancellation",
+      "plural": "Conference Booking Cancellations",
+      "route": "/conference-booking-cancellations",
+      "seed": [
+        {
+          "cancellationCode": "CBC-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Conference Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "cancellationNo": "CBC-2026-0001",
+          "reason": "Northstar Operations Conference Booking Cancellation 1",
+          "refundAmount": 1250,
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "cancellationCode": "CBC-2026-0002",
+          "name": "Diya Patel",
+          "category": "Conference Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "cancellationNo": "CBC-2026-0002",
+          "reason": "Greenfield Services Conference Booking Cancellation 2",
+          "refundAmount": 2500,
+          "title": "Conference Booking Cab Reservation"
+        },
+        {
+          "cancellationCode": "CBC-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Conference Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "cancellationNo": "CBC-2026-0003",
+          "reason": "BluePeak Solutions Conference Booking Cancellation 3",
+          "refundAmount": 3750,
+          "title": "Conference Booking Equipment Booking"
+        },
+        {
+          "cancellationCode": "CBC-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Conference Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "cancellationNo": "CBC-2026-0004",
+          "reason": "MetroCare Group Conference Booking Cancellation 4",
+          "refundAmount": 5000,
+          "title": "Conference Booking Room Booking Slot"
+        },
+        {
+          "cancellationCode": "CBC-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Conference Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "cancellationNo": "CBC-2026-0005",
+          "reason": "Sunrise Associates Conference Booking Cancellation 5",
+          "refundAmount": 6250,
+          "title": "Conference Booking Event Ticket Request"
+        },
+        {
+          "cancellationCode": "CBC-2026-0006",
+          "name": "Isha Nair",
+          "category": "Conference Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "cancellationNo": "CBC-2026-0006",
+          "reason": "Vertex Admin Office Conference Booking Cancellation 6",
+          "refundAmount": 7500,
+          "title": "Conference Booking Cab Reservation"
+        }
+      ]
+    }
+  ]
+}
